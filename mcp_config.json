@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "knowledge-base": {
+      "command": "/Users/tianmac/vscode/造价投标文件生成/.venv312/bin/python",
+      "args": ["/Users/tianmac/vscode/造价投标文件生成/mcp_server.py"],
+      "env": {}
+    }
+  }
+}

@@ -1,0 +1,88 @@
+# Python
+.venv*/
+.venv312/
+.venv_marker/
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
+
+# 输出和日志
+outputs/
+生成输出/
+生成日志*.txt
+*.log
+graphrag_*.log
+import_monitor.log
+streamlit.log
+monitor_report.log
+process_queue_cli.log
+
+# 临时和状态文件
+import_queue.json
+index_queue.json
+graphrag_state.json
+graphrag.pid
+gen.pid
+watchdog.pid
+*_heartbeat.json
+
+# 敏感配置
+*.env
+.env.local
+.env.*.local
+ai_workspace.html
+
+# 数据库文件（排除数据，保留模块）
+*.db
+*.sqlite
+*.sqlite3
+
+# 知识库数据（排除数据，保留代码）
+知识库文件/
+ragtest/input/
+ragtest/output/
+ragtest/lancedb/
+ragtest/*.parquet
+ragtest/tags/*.json
+
+# uploads 目录的数据
+uploads/*
+!uploads/.gitkeep
+
+# Parquet 数据文件
+*.parquet
+
+# AI 会话和上下文
+ai_context.json
+rules.json
+
+# 备份文件
+*.bak
+*.backup
+CLAUDE.md.backup
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 临时文件
+tmp/
+temp/
+log.txt
+ollama.log
+主日志.log
+
+# 会话记录（可选排除）
+会话记录/
+会话记录.md
+
+# 已有内容
+已有内容/
+
+# 标签数据
+标签数据/

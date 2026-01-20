@@ -1,0 +1,42 @@
+{
+  "download_dir": "./知识库文件",
+  "auto_tag": true,
+  "check_interval": 300,
+  
+  "jianguoyun": {
+    "enabled": false,
+    "username": "your_email@example.com",
+    "password": "your_app_password",
+    "webdav_url": "https://dav.jianguoyun.com/dav/",
+    "sync_folder": "知识库文件"
+  },
+  
+  "email": {
+    "enabled": false,
+    "accounts": [
+      {
+        "name": "QQ邮箱",
+        "imap_server": "imap.qq.com",
+        "imap_port": 993,
+        "username": "your_qq@qq.com",
+        "password": "your_authorization_code",
+        "folder": "INBOX",
+        "filter_subject": "知识库"
+      }
+    ]
+  },
+  
+  "aliyundrive": {
+    "enabled": false,
+    "refresh_token": "",
+    "sync_folder": "知识库文件"
+  },
+  
+  "baidupan": {
+    "enabled": false,
+    "app_key": "",
+    "secret_key": "",
+    "access_token": "",
+    "sync_folder": "/知识库文件"
+  }
+}

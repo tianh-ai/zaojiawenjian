@@ -1,0 +1,64 @@
+# 虚拟环境
+.venv*
+.venv/
+.venv312/
+.venv_marker/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 大型数据文件
+*.parquet
+*.db
+*.sqlite
+
+# 日志文件
+*.log
+graphrag_*.log
+
+# 输出目录
+output/
+outputs/
+uploads/
+生成输出/
+生成日志*.txt
+
+# Node
+node_modules/
+
+# Git
+.git/
+
+# 知识库数据（太大）
+ragtest/input/
+ragtest/output/
+知识库文件/
+
+# 临时文件
+*.pid
+*.json.bak
+
+# ============================================
+# Claude Context Management - 幻觉防护
+# ============================================
+
+## ⚠️ 强制检查规则（在每次重要操作前）
+
+### 必须执行的检查：
+./reality_check.sh
+
+### 幻觉警示信号：
+- "应该"、"可能"、"大概" → 必须验证
+- "已完成" → 检查 ls -lh
+- "运行中" → 检查 ps -p
+- "设计要求" → 读取 FINAL_DESIGN.md
+
+### 必须重读的时机：
+- 每10轮对话后
+- 每15分钟后
+- 操作系统资源时
+- 修改文件前
+- 启动进程前
+
